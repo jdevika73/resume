@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Devika Jain — Digital Business & Entrepreneurship</title>
+  <meta name="description" content="Devika Jain — BBA Digital Business & Entrepreneurship student at IIM Bangalore. Entrepreneur-in-making, baker, and animal advocate."/>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,700;1,400;1,500&family=DM+Sans:wght@300;400;500;600&family=IBM+Plex+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Custom cursor -->
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <!-- Grain overlay -->
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- ─── NAV ─── -->
+  <nav class="nav" id="navbar">
+    <a href="#home" class="nav-logo">
+      <span class="nav-logo-initials">DJ</span>
+      <span class="nav-logo-label">Portfolio</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#about"       class="nav-link" data-text="About">About</a></li>
+      <li><a href="#education"   class="nav-link" data-text="Education">Education</a></li>
+      <li><a href="#experience"  class="nav-link" data-text="Experience">Experience</a></li>
+      <li><a href="#achievements" class="nav-link" data-text="Wins">Wins</a></li>
+      <li><a href="#skills"      class="nav-link" data-text="Skills">Skills</a></li>
+      <li><a href="#contact"     class="nav-link" data-text="Contact">Contact</a></li>
+    </ul>
+    <div class="nav-status">
+      <span class="status-dot"></span>
+      <span class="status-text">Open to opportunities</span>
+    </div>
+  </nav>
+
+  <!-- ─── HERO ─── -->
+  <section class="hero" id="home">
+    <!-- Animated background grid -->
+    <div class="hero-grid" aria-hidden="true"></div>
+    <!-- Glow orbs -->
+    <div class="orb orb-1" aria-hidden="true"></div>
+    <div class="orb orb-2" aria-hidden="true"></div>
+    <div class="orb orb-3" aria-hidden="true"></div>
+
+    <div class="hero-inner">
+      <div class="hero-eyebrow">
+        <span class="eyebrow-line"></span>
+        <span class="eyebrow-text">IIM Bangalore · BBA Digital Business &amp; Entrepreneurship</span>
+        <span class="eyebrow-line"></span>
+      </div>
+
+      <h1 class="hero-name">
+        <span class="name-first fade-up" style="--d:0.1s">Devika</span>
+        <span class="name-last fade-up" style="--d:0.25s">Jain</span>
+      </h1>
+
+      <p class="hero-tagline fade-up" style="--d:0.4s">
+        Building ventures by day.<br>
+        <em>Kneading dough &amp; feeding strays by soul.</em>
+      </p>
+
+      <div class="hero-chips fade-up" style="--d:0.55s">
+        <span class="chip chip-iimb">🏛 IIM Bangalore</span>
+        <span class="chip chip-christ">🎓 CHRIST University</span>
+        <span class="chip">📊 Decision Science</span>
+        <span class="chip">🎂 Baker at Heart</span>
+        <span class="chip">🐾 Animal Advocate</span>
+        <span class="chip">🎵 70s Bollywood</span>
+      </div>
+
+      <div class="hero-actions fade-up" style="--d:0.7s">
+        <a href="#contact" class="btn-primary">Let's Connect</a>
+        <a href="#about" class="btn-ghost">Explore ↓</a>
+      </div>
+    </div>
+
+    <!-- Marquee ticker -->
+    <div class="marquee-wrap" aria-hidden="true">
+      <div class="marquee-track">
+        <span class="marquee-item">Digital Business</span>
+        <span class="marquee-sep">✦</span>
+        <span class="marquee-item">Entrepreneurship</span>
+        <span class="marquee-sep">✦</span>
+        <span class="marquee-item">Decision Science</span>
+        <span class="marquee-sep">✦</span>
+        <span class="marquee-item">Case Competitor</span>
+        <span class="marquee-sep">✦</span>
+        <span class="marquee-item">Creative Thinker</span>
+        <span class="marquee-sep">✦</span>
+        <span class="marquee-item">IIM Bangalore</span>
+        <span class="marquee-sep">✦</span>
+        <span class="marquee-item">Social Impact</span>
+        <span class="marquee-sep">✦</span>
+        <span class="marquee-item">Digital Business</span>
+        <span class="marquee-sep">✦</span>
+        <span class="marquee-item">Entrepreneurship</span>
+        <span class="marquee-sep">✦</span>
+        <span class="marquee-item">Decision Science</span>
+        <span class="marquee-sep">✦</span>
+        <span class="marquee-item">Case Competitor</span>
+        <span class="marquee-sep">✦</span>
+        <span class="marquee-item">Creative Thinker</span>
+        <span class="marquee-sep">✦</span>
+        <span class="marquee-item">IIM Bangalore</span>
+        <span class="marquee-sep">✦</span>
+        <span class="marquee-item">Social Impact</span>
+        <span class="marquee-sep">✦</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── ABOUT ─── -->
+  <section class="section about" id="about">
+    <div class="container">
+      <div class="section-label">01 — About</div>
+      <div class="about-grid">
+        <div class="about-left">
+          <h2 class="section-heading reveal">
+            Not your<br>
+            <em>average MBA<br>candidate.</em>
+          </h2>
+          <div class="about-avatar reveal">
+            <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" class="avatar-svg" aria-label="Devika Jain avatar">
+              <defs>
+                <radialGradient id="bg1" cx="35%" cy="30%" r="70%">
+                  <stop offset="0%" stop-color="#c4aeff"/>
+                  <stop offset="50%" stop-color="#7c4dbd"/>
+                  <stop offset="100%" stop-color="#1a0d3d"/>
+                </radialGradient>
+                <radialGradient id="glow1" cx="50%" cy="50%" r="50%">
+                  <stop offset="0%" stop-color="#9b6dff" stop-opacity="0.5"/>
+                  <stop offset="100%" stop-color="#9b6dff" stop-opacity="0"/>
+                </radialGradient>
+              </defs>
+              <circle cx="100" cy="100" r="98" fill="url(#glow1)" opacity="0.6"/>
+              <circle cx="100" cy="100" r="85" fill="url(#bg1)"/>
+              <!-- Decorative rings -->
+              <circle cx="100" cy="100" r="65" fill="none" stroke="#d4b8ff" stroke-width="0.6" stroke-opacity="0.35" stroke-dasharray="4 8"/>
+              <circle cx="100" cy="100" r="45" fill="none" stroke="#d4b8ff" stroke-width="0.4" stroke-opacity="0.2"/>
+              <!-- Cross lines -->
+              <line x1="100" y1="16" x2="100" y2="184" stroke="#e0d4ff" stroke-width="0.5" stroke-opacity="0.2"/>
+              <line x1="16" y1="100" x2="184" y2="100" stroke="#e0d4ff" stroke-width="0.5" stroke-opacity="0.2"/>
+              <!-- Initial -->
+              <text x="100" y="115" text-anchor="middle" font-family="Playfair Display, serif" font-size="52" font-weight="500" fill="#f5f0ff" opacity="0.95">D</text>
+              <!-- Corner dots -->
+              <circle cx="100" cy="18" r="3" fill="#c4aeff" opacity="0.8"/>
+              <circle cx="100" cy="182" r="3" fill="#c4aeff" opacity="0.8"/>
+              <circle cx="18" cy="100" r="3" fill="#c4aeff" opacity="0.8"/>
+              <circle cx="182" cy="100" r="3" fill="#c4aeff" opacity="0.8"/>
+              <!-- Accent dots -->
+              <circle cx="160" cy="55" r="2" fill="#d4af7a" opacity="0.7"/>
+              <circle cx="40" cy="145" r="2" fill="#d4af7a" opacity="0.7"/>
+            </svg>
+          </div>
+        </div>
+        <div class="about-right">
+          <p class="about-body reveal">
+            I'm <strong>Devika Jain</strong> — a student at <strong>IIM Bangalore's BBA in Digital Business &amp; Entrepreneurship</strong> programme, simultaneously pursuing a <strong>BBA in Decision Science</strong> at CHRIST University, Bengaluru. I exist at the intersection of data, digital strategy, and human-centered thinking.
+          </p>
+          <p class="about-body reveal">
+            My approach to business is simple: <strong>understand the system, find the gaps, build something that matters.</strong> Whether it's cracking a case competition, designing a marketing campaign, or securing a farm's first B2B client — I bring the same analytical precision and creative conviction to everything.
+          </p>
+          <p class="about-body reveal">
+            Beyond the classroom, I'm chasing two long-game dreams: <strong>opening a bakery</strong> (every recipe I test is R&amp;D) and <strong>founding an animal NGO</strong> to give stray dogs and cats a fighting chance. And through it all, there's always a Kishore Kumar track playing somewhere in the background.
+          </p>
+          <div class="about-quote reveal">
+            <div class="quote-glyph">"</div>
+            <blockquote>
+              Precision in thought. Warmth in action. The rest figures itself out.
+            </blockquote>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── EDUCATION ─── -->
+  <section class="section education" id="education">
+    <div class="container">
+      <div class="section-label">02 — Education</div>
+      <h2 class="section-heading reveal">Where the<br><em>mind is made.</em></h2>
+      <div class="edu-layout">
+
+        <!-- IIMB — FEATURED -->
+        <div class="edu-featured reveal">
+          <div class="edu-featured-badge">Primary Focus</div>
+          <div class="edu-featured-top">
+            <div class="edu-inst-logo">IIM<br>Bangalore</div>
+            <div class="edu-featured-meta">
+              <span class="edu-tag edu-tag-gold">Flagship Degree</span>
+              <span class="edu-date">Aug 2025 – Jun 2028</span>
+            </div>
+          </div>
+          <h3 class="edu-featured-title">BBA in Digital Business<br>&amp; Entrepreneurship</h3>
+          <p class="edu-featured-sub">Indian Institute of Management Bangalore</p>
+          <div class="edu-featured-tags">
+            <span class="mini-tag">Digital Strategy</span>
+            <span class="mini-tag">Entrepreneurship</span>
+            <span class="mini-tag">Business Innovation</span>
+            <span class="mini-tag">Technology Management</span>
+          </div>
+          <div class="edu-featured-bar" aria-hidden="true">
+            <div class="edu-bar-fill"></div>
+          </div>
+          <p class="edu-bar-label">Programme in progress — 2025</p>
+        </div>
+
+        <!-- CHRIST — Secondary -->
+        <div class="edu-secondary reveal">
+          <div class="edu-sec-header">
+            <div class="edu-sec-icon">🎓</div>
+            <span class="edu-tag edu-tag-purple">Concurrent Degree</span>
+          </div>
+          <h3 class="edu-sec-title">BBA in Decision Science</h3>
+          <p class="edu-sec-inst">CHRIST (Deemed to be University)<br>School of Business &amp; Management · Bengaluru</p>
+          <span class="edu-date">Aug 2024 – Jun 2027</span>
+          <div class="edu-sec-subjects">
+            <span class="mini-tag">Quantitative Methods</span>
+            <span class="mini-tag">Analytics</span>
+            <span class="mini-tag">Business Management</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── EXPERIENCE ─── -->
+  <section class="section experience" id="experience">
+    <div class="container">
+      <div class="section-label">03 — Experience</div>
+      <h2 class="section-heading reveal">Doing the<br><em>real work.</em></h2>
+
+      <div class="timeline">
+        <!-- Noble Farms -->
+        <div class="tl-item reveal">
+          <div class="tl-spine">
+            <div class="tl-dot"></div>
+            <div class="tl-line"></div>
+          </div>
+          <div class="tl-body">
+            <div class="tl-header">
+              <div>
+                <span class="tl-role">Intern</span>
+                <span class="tl-period">Mar 2023 – Nov 2024</span>
+              </div>
+              <div class="tl-company-badge">Noble Farms</div>
+            </div>
+            <h3 class="tl-org">Noble Farms — Hydroponic Farm, Jaipur</h3>
+            <div class="tl-points">
+              <div class="tl-point">
+                <span class="tl-arrow">→</span>
+                <p>Maintained and monitored crop health across multiple growth stages, supporting yield consistency and quality outcomes.</p>
+              </div>
+              <div class="tl-point">
+                <span class="tl-arrow">→</span>
+                <p>Designed promotional content including posters and business cards, building a consistent visual identity for the brand.</p>
+              </div>
+              <div class="tl-point">
+                <span class="tl-arrow">→</span>
+                <p>Drove digital marketing and exhibition outreach, enhancing local brand visibility and community reach.</p>
+              </div>
+              <div class="tl-point tl-point-highlight">
+                <span class="tl-arrow">→</span>
+                <p><strong>Secured the farm's first-ever B2B client</strong> through targeted outreach — turning a startup into a business partner ecosystem.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Mathurbhoomi -->
+        <div class="tl-item reveal">
+          <div class="tl-spine">
+            <div class="tl-dot"></div>
+          </div>
+          <div class="tl-body">
+            <div class="tl-header">
+              <div>
+                <span class="tl-role">Volunteer Teacher</span>
+                <span class="tl-period">Aug 2024 – Feb 2025</span>
+              </div>
+              <div class="tl-company-badge">NGO</div>
+            </div>
+            <h3 class="tl-org">Mathurbhoomi Organisation, Bangalore</h3>
+            <div class="tl-points">
+              <div class="tl-point">
+                <span class="tl-arrow">→</span>
+                <p>Taught Mathematics, Spoken English, and Geography to students across Grades 1–9.</p>
+              </div>
+              <div class="tl-point tl-point-highlight">
+                <span class="tl-arrow">→</span>
+                <p>Completed <strong>30+ hours of verified community service</strong>, reinforcing a commitment to social impact beyond the boardroom.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── ACHIEVEMENTS ─── -->
+  <section class="section achievements" id="achievements">
+    <div class="container">
+      <div class="section-label">04 — Wins</div>
+      <h2 class="section-heading reveal">Competed.<br><em>Delivered. Repeated.</em></h2>
+      <div class="ach-grid">
+
+        <div class="ach-card ach-card-gold reveal">
+          <div class="ach-rank">3rd</div>
+          <div class="ach-body">
+            <h4>Case Conclave 2026</h4>
+            <p>Insider Summit · A-Quant × CHRIST University</p>
+            <span class="ach-date">February 2026</span>
+          </div>
+          <div class="ach-icon-wrap">🏆</div>
+        </div>
+
+        <div class="ach-card reveal">
+          <div class="ach-badge">National</div>
+          <div class="ach-body">
+            <h4>Maverion 2026</h4>
+            <p>Mesa School of Business × HackCulture × Epigamia — national-level business case competition.</p>
+            <span class="ach-date">2026</span>
+          </div>
+          <div class="ach-icon-wrap">🎯</div>
+        </div>
+
+        <div class="ach-card reveal">
+          <div class="ach-badge">Academic</div>
+          <div class="ach-body">
+            <h4>All-Round Excellence Award</h4>
+            <p>Neerja Modi School, Jaipur — awarded for holistic academic and extracurricular excellence.</p>
+          </div>
+          <div class="ach-icon-wrap">⭐</div>
+        </div>
+
+        <div class="ach-card reveal">
+          <div class="ach-badge">Community</div>
+          <div class="ach-body">
+            <h4>Blood Donation Drive</h4>
+            <p>Active participant in community health and social responsibility initiatives.</p>
+          </div>
+          <div class="ach-icon-wrap">🩸</div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── SKILLS ─── -->
+  <section class="section skills" id="skills">
+    <div class="container">
+      <div class="section-label">05 — Skills</div>
+      <h2 class="section-heading reveal">The toolkit<br><em>I bring.</em></h2>
+      <div class="skills-grid">
+
+        <div class="skills-col reveal">
+          <h4 class="skills-col-title">
+            <span class="skills-col-icon">🎨</span> Design &amp; Tools
+          </h4>
+          <div class="skill-bars">
+            <div class="skill-bar-item">
+              <span>Canva</span>
+              <div class="bar"><div class="bar-fill" style="--w:90%"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <span>PowerPoint</span>
+              <div class="bar"><div class="bar-fill" style="--w:85%"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <span>Poster &amp; Print Design</span>
+              <div class="bar"><div class="bar-fill" style="--w:80%"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <span>Microsoft Word</span>
+              <div class="bar"><div class="bar-fill" style="--w:88%"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skills-col reveal">
+          <h4 class="skills-col-title">
+            <span class="skills-col-icon">🧠</span> Domain Knowledge
+          </h4>
+          <div class="skill-tags-wrap">
+            <span class="stag">Digital Marketing</span>
+            <span class="stag">Business Case Analysis</span>
+            <span class="stag">Hydroponic Farming</span>
+            <span class="stag">B2B Strategy</span>
+            <span class="stag">Decision Science</span>
+            <span class="stag">Entrepreneurship</span>
+            <span class="stag">Digital Business</span>
+          </div>
+        </div>
+
+        <div class="skills-col reveal">
+          <h4 class="skills-col-title">
+            <span class="skills-col-icon">⚡</span> Core Competencies
+          </h4>
+          <div class="competency-list">
+            <div class="comp-item">
+              <div class="comp-dot"></div>
+              <span>Business Case Analysis</span>
+            </div>
+            <div class="comp-item">
+              <div class="comp-dot"></div>
+              <span>Communication &amp; Presentation</span>
+            </div>
+            <div class="comp-item">
+              <div class="comp-dot"></div>
+              <span>Creative Problem Solving</span>
+            </div>
+            <div class="comp-item">
+              <div class="comp-dot"></div>
+              <span>Social Impact Thinking</span>
+            </div>
+            <div class="comp-item">
+              <div class="comp-dot"></div>
+              <span>Client Outreach &amp; B2B Sales</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="skills-col reveal">
+          <h4 class="skills-col-title">
+            <span class="skills-col-icon">🌐</span> Languages
+          </h4>
+          <div class="lang-list">
+            <div class="lang-item">
+              <span class="lang-name">English</span>
+              <span class="lang-level">Fluent</span>
+              <div class="lang-dots">
+                <span class="ldot ldot-fill"></span><span class="ldot ldot-fill"></span>
+                <span class="ldot ldot-fill"></span><span class="ldot ldot-fill"></span>
+                <span class="ldot ldot-fill"></span>
+              </div>
+            </div>
+            <div class="lang-item">
+              <span class="lang-name">Hindi</span>
+              <span class="lang-level">Native</span>
+              <div class="lang-dots">
+                <span class="ldot ldot-fill"></span><span class="ldot ldot-fill"></span>
+                <span class="ldot ldot-fill"></span><span class="ldot ldot-fill"></span>
+                <span class="ldot ldot-fill"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── BEYOND THE CV ─── -->
+  <section class="section beyond" id="beyond">
+    <div class="container">
+      <div class="section-label">06 — Beyond the CV</div>
+      <h2 class="section-heading reveal">The full<br><em>picture of me.</em></h2>
+      <div class="beyond-grid">
+
+        <div class="beyond-card reveal">
+          <div class="beyond-emoji-wrap">🎂</div>
+          <h4>Passionate Baker</h4>
+          <p>Baking isn't a weekend hobby — it's the North Star. Every batch of cookies and braided loaf is a prototype for the bakery I intend to open. The analytics side of me tracks recipes with the same rigour as a business model.</p>
+          <div class="beyond-dream">Dream: Own a bakery ✦</div>
+        </div>
+
+        <div class="beyond-card reveal">
+          <div class="beyond-emoji-wrap">🐾</div>
+          <h4>Animal Advocate</h4>
+          <p>Stray dogs and cats are not a problem to be managed — they're lives to be championed. The long game includes building an NGO that changes how India treats its street animals. One rescue at a time.</p>
+          <div class="beyond-dream">Dream: Found an Animal NGO ✦</div>
+        </div>
+
+        <div class="beyond-card reveal">
+          <div class="beyond-emoji-wrap">🎵</div>
+          <h4>Old Bollywood Soul</h4>
+          <p>If it features Kishore Kumar, Lata Mangeshkar, or R.D. Burman, it's already on repeat. The 1970s–90s era of Bollywood had a kind of soul that modern music is still chasing. Timeless by design.</p>
+          <div class="beyond-dream">Eternal playlist: 1974–1993 ✦</div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── CONTACT ─── -->
+  <section class="section contact" id="contact">
+    <div class="container">
+      <div class="section-label">07 — Contact</div>
+      <div class="contact-inner">
+        <div class="contact-left reveal">
+          <h2 class="section-heading">Let's<br><em>build something.</em></h2>
+          <p class="contact-sub">Whether it's a case collaboration, an opportunity, or just a conversation about sourdough and Bollywood — reach out. I respond.</p>
+          <div class="contact-social">
+            <div class="social-note">📍 Bengaluru, Karnataka, India</div>
+          </div>
+        </div>
+        <div class="contact-right reveal">
+          <a href="mailto:jdevika73@gmail.com" class="contact-card">
+            <span class="contact-card-icon">✉</span>
+            <div>
+              <div class="contact-card-label">Email</div>
+              <div class="contact-card-value">jdevika73@gmail.com</div>
+            </div>
+            <span class="contact-card-arrow">↗</span>
+          </a>
+          <a href="tel:+919660866141" class="contact-card">
+            <span class="contact-card-icon">📞</span>
+            <div>
+              <div class="contact-card-label">Phone</div>
+              <div class="contact-card-value">+91 96608 66141</div>
+            </div>
+            <span class="contact-card-arrow">↗</span>
+          </a>
+          <div class="contact-card contact-card-static">
+            <span class="contact-card-icon">🏛</span>
+            <div>
+              <div class="contact-card-label">Institution</div>
+              <div class="contact-card-value">IIM Bangalore · CHRIST University</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── FOOTER ─── -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-left">
+        <span class="footer-name">Devika Jain</span>
+        <span class="footer-sub">Digital Business &amp; Entrepreneurship · IIM Bangalore</span>
+      </div>
+      <div class="footer-right">
+        <span class="footer-copy">Made with intention — and a Lata Mangeshkar track in the background.</span>
+        <span class="footer-year">© 2025</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
